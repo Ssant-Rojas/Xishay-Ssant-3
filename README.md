@@ -4,3 +4,7 @@
 
 
 - Garzon Vive
+- Naruto
+- Hora de aventura 
+- Berserk
+- 
